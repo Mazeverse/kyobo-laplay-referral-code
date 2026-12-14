@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://kyobo-laplay-referral-code.vercel.app/sitemap.xml
